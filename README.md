@@ -260,3 +260,23 @@ Techno India University
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository and the live dashboard.
+
+
+## 🏗️ System Architecture
+
+The following diagram represents the complete workflow of EduPulse.
+
+```mermaid
+flowchart TD
+    A["OULAD Dataset"] --> B["Data Preprocessing"]
+    B --> C["Day-30 Feature Engineering"]
+    C --> D["Machine Learning Models"]
+    D --> E["Model Evaluation"]
+    D --> F["SHAP Explainability"]
+    D --> G["Fairness Analysis"]
+    E --> H["Streamlit Dashboard"]
+    F --> H
+    G --> H
+    H --> I["Student Risk Prediction"]
+    H --> J["Prediction History"]
+```

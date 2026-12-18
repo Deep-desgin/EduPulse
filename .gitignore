@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+# Raw datasets
+data/Raw/
+data/raw/
+
+# Local prediction history
+data/Processed/prediction_history.csv
+
+# Python cache
+__pycache__/
+*.pyc
